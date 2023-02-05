@@ -10,12 +10,15 @@ Nanoloop Mobile Tutorial(s) on iOS and Android.
     * Click Tips
   * Pattern Mode
     * Channels v. Patterns 
-    * Start & Stop
     * Notes
       * Parameters
       * Random 
       * Meta step
+    * Start & Stop
+    * Pattern Length
+    * Pattern Shift
     * Shuffle
+    * Octave
     * Copy & Paste
   * Song Mode
     * Creating songs
