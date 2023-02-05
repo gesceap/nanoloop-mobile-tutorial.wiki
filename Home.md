@@ -9,7 +9,8 @@ Nanoloop Mobile Tutorial(s) on iOS and Android.
     * ? Menu
     * Click Tips
   * Pattern Mode
-    * Channels v. Patterns 
+    * Channels v. Patterns
+      * Rename
     * Notes
       * Parameters
       * Random 
