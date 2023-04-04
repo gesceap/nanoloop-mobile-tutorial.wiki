@@ -18,21 +18,31 @@ If at any time you need more details about a button just click and hold for tips
 
 #### Pattern Mode
 
-By clicking on the pattern mode button ![pattern] you can modify the currently playing pattern.
+By clicking on the pattern mode button ![pattern] you can modify the currently playing pattern. This is the default screen when starting a new project.
 
-    * Channels v. Patterns
-      * Rename
-    * Notes
+![step_sequencer] 
+
+##### Channels & Patterns
+
+A channel is an organization of sequences for a instrument. You have 8 channels in total which appear below the 4x4 grid at the bottom of the screen with the letters a-h
+
+![a]![b]![c]![d]![e]![f]![g]![h]
+
+To rename the letter just hold down 👇 the channel letter and a keypad will show up. You can choose a different letter.
+
+    
+##### Notes
       * Parameters
       * Random 
       * Meta step
-    * Start & Stop
-    * Pattern Length
-    * Pattern Shift
-    * Shuffle
-    * Octave
-    * Copy & Paste
-  * Song Mode
+##### Start & Stop
+##### Pattern Length
+##### Pattern Shift
+##### Shuffle
+##### Octave
+##### Copy & Paste
+
+#### Song Mode
     * Creating songs
       * Numbers in Channels 
     * Highlight loop
@@ -42,7 +52,7 @@ By clicking on the pattern mode button ![pattern] you can modify the currently p
     * Global vs Local
       * Global instrument parameters 
       * Local note parameters
-* Additional features
+#### Additional features
   * Bank mode
     * Instruments per bank
     * One sample only 
@@ -95,10 +105,10 @@ By clicking on the pattern mode button ![pattern] you can modify the currently p
 [7]: https://user-images.githubusercontent.com/33520071/229681629-6af4aad6-a2b7-42c6-b21c-aded110c5f9f.jpg
 [8]: https://user-images.githubusercontent.com/33520071/229681634-ae433101-bf05-4056-8c72-490e3d1b5c68.jpg
 [9]: https://user-images.githubusercontent.com/33520071/229681637-3e9c3a4d-0cbd-418b-9f06-7234d9d553e4.jpg
-[A]: https://user-images.githubusercontent.com/33520071/229681676-fa202bbf-4733-487b-852d-3b1e70c09dd2.jpg
-[B]: https://user-images.githubusercontent.com/33520071/229681681-6cf1ce5e-dad2-4306-afbd-9ca76da6f1e0.jpg
-[C]: https://user-images.githubusercontent.com/33520071/229681683-0f11707b-9de8-4062-a20a-5c6e63ff2b8c.jpg
-[D]: https://user-images.githubusercontent.com/33520071/229681687-074db2b2-3803-4a98-afa0-bf84a65a513c.jpg
+[upper_a]: https://user-images.githubusercontent.com/33520071/229681676-fa202bbf-4733-487b-852d-3b1e70c09dd2.jpg
+[upper_b]: https://user-images.githubusercontent.com/33520071/229681681-6cf1ce5e-dad2-4306-afbd-9ca76da6f1e0.jpg
+[upper_c]: https://user-images.githubusercontent.com/33520071/229681683-0f11707b-9de8-4062-a20a-5c6e63ff2b8c.jpg
+[upper_d]: https://user-images.githubusercontent.com/33520071/229681687-074db2b2-3803-4a98-afa0-bf84a65a513c.jpg
 [a]: https://user-images.githubusercontent.com/33520071/229681675-6baa97cc-7432-439b-af79-5ed798d6e826.jpg
 [b]: https://user-images.githubusercontent.com/33520071/229681678-76a6df96-ec0f-49c2-a6e6-8e54018205a5.jpg
 [c]: https://user-images.githubusercontent.com/33520071/229681682-4ace14f7-d9a8-4917-ba7f-aa5066f88be2.jpg
