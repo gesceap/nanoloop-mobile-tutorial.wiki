@@ -79,7 +79,7 @@ The LFO ![lfo] and LFO Frequency ![lfo_freq] apply to the LFO chosen above the m
 1. Downward ![backslash]
 2. Upward ![forward_slash]
 3. Alternating ![sine]
-to
+
 The LFO is applied to what appears next to it which is the instrument's 
 
 1. Pitch ![pitch]
