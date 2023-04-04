@@ -4,33 +4,22 @@ Nanoloop Mobile Tutorial(s) on iOS and Android.
 
 ## General Guide
 
-### Overview
+### Interface 
 
-Black or White mode of nanoloop interface
+the nanoloop mobile app interface
 
+#### Help
+ 
+To get help use the `?` Menu by clicking ![?] 
 
+It will display a good overview of the app and how to get started.
 
-File interface
+If at any time you need more details about a button just click and hold for tips to be displayed.
 
+#### Pattern Mode
 
-Instruments
+By clicking on the pattern mode button ![pattern] you can modify the currently playing pattern.
 
-
-Step Sequencer
-
-
-Song editor and params
-
-
-Muted channels
-
-
-
-
-  * General help
-    * ? Menu
-    * Click Tips
-  * Pattern Mode
     * Channels v. Patterns
       * Rename
     * Notes
