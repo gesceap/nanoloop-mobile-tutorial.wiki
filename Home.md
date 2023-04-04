@@ -1,24 +1,36 @@
 # Nanoloop Mobile Tutorial
 
-Nanoloop Mobile Tutorial(s) on iOS and Android.
+This is a unofficial text Nanoloop Mobile Tutorial. 
+
+It's goal is to be used as a more in depth reference to the built-in help screen of the app.
+
+The hope is that one can quickly review sections to learn specific features of the app.
+
+This tutorial should be sufficient for users of iOS and Android. If there are any fundamental differences they will be mentioned in the sections below.
 
 ## General Guide
 
+Let's go over the fundamental aspects of the nanoloop mobile app.
+
 ### Interface 
 
-the nanoloop mobile app interface
+The fundamental nanoloop mobile interface based on a 4x4 grid. It is a 16 step sequence put into a square. 
+
+All aspects of creating sounds comes by using this grid step sequencer.
+
+    IMAGE 4X4 GRID
 
 #### Help
  
-To get help use the `?` Menu by clicking ![?] 
+To get help use the `?` Menu by tapping ![?] 
 
 It will display a good overview of the app and how to get started.
 
-If at any time you need more details about a button just click and hold for tips to be displayed.
+If at any time you need more details about a button just tap and hold for tips to be displayed.
 
 #### Pattern Mode
 
-By clicking on the pattern mode button ![pattern] you can modify the currently playing pattern. This is the default screen when starting a new project.
+By tapping on the pattern mode button ![pattern] you can modify the currently playing pattern in the step sequencer. This is the default screen when starting a new project.
 
 ![step_sequencer] 
 
@@ -30,7 +42,8 @@ A channel is an organization of sequences for a instrument. You have 8 channels 
 
 To rename the letter just hold down 👇 the channel letter and a keypad will show up. You can choose a different letter.
 
-    
+    GIF RENAME 
+
 ##### Notes
       * Parameters
       * Random 
@@ -59,17 +72,19 @@ To rename the letter just hold down 👇 the channel letter and a keypad will sh
 
 ## Advanced Topics
 
-* Synth programming
+Let's go over some more advanced topics of the nanoloop mobile app.
+
+### Synth programming
   * Monophonic
   * Polyphonic
   * Detuning and “Arp-like Chords”
-* Bass programming
+### Bass programming
   * FM and Square
   * Layering & Detune 
-* Wave programming
+### Wave programming
   * Importing, Loading & Recording
   * Note looping
-* Drum Programming
+### Drum Programming
   * Synthesis
   * Samples
     * Loops
