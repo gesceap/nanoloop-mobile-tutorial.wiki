@@ -50,12 +50,12 @@ To choose the instrument for the channel, tap the channel then tap the instrumen
 
 Instruments are associated to a channel, there are four types of instruments to choose from:
 
-1. Pulse wave
-2. FM
-3. Noize
-4. Sample
+1. Pulse wave ![pulse]
+2. FM ![fm]
+3. Noize ![noize]
+4. Sample ![sample]
 
-Tap the instrument in the upper right hand corner to change the types ![pulse]![fm]![noize]![sample]
+Tap the instrument in the upper right hand corner to change the types 
 
 **Pulse wave instrument**
 
