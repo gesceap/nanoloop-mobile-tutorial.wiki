@@ -8,6 +8,7 @@ Nanoloop Mobile Tutorial(s) on iOS and Android.
 
 Black or White mode of nanoloop interface
 
+![black mode][black_mode]
 
 File interface
 
@@ -75,7 +76,9 @@ Muted channels
     * Loops
     * Stabs
 
-![black_mode](https://user-images.githubusercontent.com/33520071/229642393-e2a49bab-db84-4c24-857d-56a56e38debd.jpg)
+[comment]: <> (Screen shots reference images)
+
+[black_mode]: https://user-images.githubusercontent.com/33520071/229642393-e2a49bab-db84-4c24-857d-56a56e38debd.jpg
 ![white_mode](https://user-images.githubusercontent.com/33520071/229642411-cb0fb691-31d3-4e01-a9cc-f04cf2e2ee1e.jpg)
 ![file_menu](https://user-images.githubusercontent.com/33520071/229642395-26a6277a-73d3-4fae-addc-d1dc3bf302b7.jpg)
 ![fm_instrument](https://user-images.githubusercontent.com/33520071/229642396-9c96603d-6577-4de6-bd51-b731c3ef9a27.jpg)
