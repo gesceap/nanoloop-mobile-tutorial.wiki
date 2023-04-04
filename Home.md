@@ -46,14 +46,14 @@ To rename the letter just hold down 👇 the channel letter and a keypad will sh
 
 ###### Instruments
 
+To choose the instrument for the channel, tap the channel then tap the instrument editor ![instrument_editor]
+
 Instruments are associated to a channel, there are four types of instruments to choose from:
 
 1. Pulse wave
 2. FM
 3. Noize
 4. Sample
-
-To choose the instrument for the channel, tap the channel then tap the instrument editor ![instrument_editor]
 
 Tap the instrument in the upper right hand corner to change the types ![pulse]![fm]![noize]![sample]
 
@@ -62,6 +62,8 @@ Tap the instrument in the upper right hand corner to change the types ![pulse]![
 ![pulse_wave_instrument]
 
 Choosing the pulse wave ![pulse] gives you the following parameters in the instrument editor
+
+![volume]![forward_slash]![backslash]![lfo]![lfo_freq]![cutoff]![pulse]![resonance]
 
 **FM Instrument**
 
@@ -238,6 +240,7 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 [fm]: https://user-images.githubusercontent.com/33520071/229681647-fe36f66e-f408-443c-808a-61affe5a191b.jpg
 [noize]: https://user-images.githubusercontent.com/33520071/229681648-9c47d490-75c8-45cf-87e6-0104195882d6.jpg
 [sample]: https://user-images.githubusercontent.com/33520071/229681649-ba4063d8-708b-47e2-b8d7-4820bb7cc12e.jpg
+[resonance]: https://user-images.githubusercontent.com/33520071/229882478-da07f499-e8e6-46e0-9104-480ef4a2aaf3.jpg
 [280a]: https://user-images.githubusercontent.com/33520071/229681650-29e97eaa-1700-48d3-8202-8152a3bbfb6f.jpg
 [top_bracket]: https://user-images.githubusercontent.com/33520071/229681651-6a35b8e5-d4e5-4dfb-bcef-3014f91643ac.jpg
 [offset]: https://user-images.githubusercontent.com/33520071/229681653-f9be9ff3-45f9-40d3-bc9f-bf1c3001abe0.jpg
