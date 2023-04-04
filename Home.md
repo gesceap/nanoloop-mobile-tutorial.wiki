@@ -88,9 +88,9 @@ The LFO is applied to what appears next to it which is the instrument's
 
 For example:
 
-Downward LFO on Pitch [![backslash]![pitch]] -> means the pitch will decrease when played
-Upward LFO on Pulse width [![backslash]![pitch]] -> means the pulse width will increase when played
-Alternating LFO on Cutoff [![backslash]![pitch]] -> means the cutoff will increase and decrease when played
+* Downward LFO on Pitch [![backslash]![pitch]] means the pitch will decrease when played
+* Upward LFO on Pulse width [![backslash]![pitch]] means the pulse width will increase when played
+* Alternating LFO on Cutoff [![backslash]![pitch]] means the cutoff will increase and decrease when played
 
 **FM Instrument**
 
