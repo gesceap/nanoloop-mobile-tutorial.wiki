@@ -45,9 +45,11 @@ To rename the letter just hold down 👇 the channel letter and a keypad will sh
     GIF RENAME 
 
 ##### Notes
-      * Parameters
-      * Random 
-      * Meta step
+
+* Parameters
+* Random 
+* Meta step
+
 ##### Start & Stop
 ##### Pattern Length
 ##### Pattern Shift
@@ -56,8 +58,8 @@ To rename the letter just hold down 👇 the channel letter and a keypad will sh
 ##### Copy & Paste
 
 #### Song Mode
-    * Creating songs
-      * Numbers in Channels 
+* Creating songs
+  * Numbers in Channels 
     * Highlight loop
     * Copy & Paste
   * Instruments 
@@ -65,30 +67,43 @@ To rename the letter just hold down 👇 the channel letter and a keypad will sh
     * Global vs Local
       * Global instrument parameters 
       * Local note parameters
+
 #### Additional features
-  * Bank mode
-    * Instruments per bank
-    * One sample only 
+* Bank mode
+ * Instruments per bank
+ * One sample only 
 
 ## Advanced Topics
 
 Let's go over some more advanced topics of the nanoloop mobile app.
 
 ### Synth programming
-  * Monophonic
-  * Polyphonic
-  * Detuning and “Arp-like Chords”
+
+* Monophonic
+* Polyphonic
+* Detuning and “Arp-like Chords”
+
 ### Bass programming
-  * FM and Square
-  * Layering & Detune 
+
+* FM and Square
+* Layering & Detune 
+
 ### Wave programming
   * Importing, Loading & Recording
   * Note looping
 ### Drum Programming
-  * Synthesis
-  * Samples
-    * Loops
-    * Stabs
+
+* Synthesis
+* Samples
+  * Loops
+  * Stabs
+
+### Effects
+
+* Chorus
+* Delay
+* Flanger
+* Distortion
 
 [comment]: <> (Screen shots reference images)
 
