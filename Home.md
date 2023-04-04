@@ -42,11 +42,50 @@ A channel is an organization of sequences for a instrument. You have 8 channels 
 
 To rename the letter just hold down 👇 the channel letter and a keypad will show up. You can choose a different letter.
 
-    GIF RENAME 
+    IMAGE RENAME 
+
+###### Instruments
+
+Instruments are associated to a channel, there are four types of instruments to choose from:
+
+1. Pulse wave
+2. FM
+3. Noize
+4. Sample
+
+To choose the instrument for the channel, tap the channel then tap the instrument editor ![instrument_editor]
+
+Tap the instrument in the upper right hand corner to change the types ![pulse]![fm]![noize]![sample]
+
+**Pulse wave instrument**
+
+![pulse_wave_instrument]
+
+Choosing the pulse wave ![pulse] gives you the following parameters in the instrument editor
+
+**FM Instrument**
+
+![fm_instrument]
+
+Choosing FM (frequency modulation) ![fm] gives you the following parameters in the instrument editor
+
+**Noise instrument**
+
+![noize_instrument]
+
+Choosing noize ![noize] gives you the following parameters in the instrument editor
+
+**Sample instrument**
+
+![sample_instrument]
+
+Choosing sample ![sample] gives you the following parameters in the instrument editor
 
 ##### Notes
 
-* Parameters
+Adding a note is done by tapping any square on the grid. the default value is `C`. You can change the note by touching the square on the grid and dragging up or down. 
+
+* Note Parameters
 * Random 
 * Meta step
 
@@ -189,12 +228,12 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 [fine_tune]: https://user-images.githubusercontent.com/33520071/229681620-4e05d251-6156-40a0-9097-4d92060a4021.jpg
 [5e0a]: https://user-images.githubusercontent.com/33520071/229681621-7c4c4df1-5df9-4be7-a685-fe191b55af6c.jpg
 [record]: https://user-images.githubusercontent.com/33520071/229681625-cf2aa939-64dc-4854-b728-a7de7c0d1a90.jpg
-[6c0a]: https://user-images.githubusercontent.com/33520071/229681628-bc95f056-a218-4875-a124-90306b12cacb.jpg
+[mono2]: https://user-images.githubusercontent.com/33520071/229681628-bc95f056-a218-4875-a124-90306b12cacb.jpg
 [equals]: https://user-images.githubusercontent.com/33520071/229681631-90f25dbd-66ff-44ee-8d85-7cda25e452bf.jpg
 [size_color]: https://user-images.githubusercontent.com/33520071/229681632-d2b5db4c-7c3f-4dfe-8e80-f416410fbda5.jpg
 [size_color2]: https://user-images.githubusercontent.com/33520071/229681638-32d18e84-8c65-4c29-b66d-5e9ca1c7e43d.jpg
 [220a]: https://user-images.githubusercontent.com/33520071/229681640-cc249357-c1a1-4e1b-be14-955971eb2f95.jpg
-[230a]: https://user-images.githubusercontent.com/33520071/229681644-ec6d012e-fb74-4ebd-a6e6-3e65c488d2d7.jpg
+[sharp]: https://user-images.githubusercontent.com/33520071/229681644-ec6d012e-fb74-4ebd-a6e6-3e65c488d2d7.jpg
 [pulse]: https://user-images.githubusercontent.com/33520071/229681645-cc1d93ef-3e22-40e9-82cb-daf279c860e0.jpg
 [fm]: https://user-images.githubusercontent.com/33520071/229681647-fe36f66e-f408-443c-808a-61affe5a191b.jpg
 [noize]: https://user-images.githubusercontent.com/33520071/229681648-9c47d490-75c8-45cf-87e6-0104195882d6.jpg
