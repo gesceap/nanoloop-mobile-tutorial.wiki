@@ -63,7 +63,34 @@ Tap the instrument in the upper right hand corner to change the types ![pulse]![
 
 Choosing the pulse wave ![pulse] gives you the following parameters in the instrument editor
 
-![volume]![forward_slash]![backslash]![lfo]![lfo_freq]![cutoff]![pulse]![resonance]
+1. Volume ![volume]
+2. Attack ![forward_slash]
+3. Decay ![backslash]
+4. LFO ![lfo]
+5. LFO Frequency ![lfo_freq]
+6. Cutoff ![cutoff]
+7. Pulse width ![pulse]
+8. Resonance ![resonance]
+
+Slide them up and down the change the global instrument parameters. 
+
+The LFO ![lfo] and LFO Frequency ![lfo_freq] apply to the LFO chosen above the main window
+
+1. Downward ![backslash]
+2. Upward ![forward_slash]
+3. Alternating ![sine]
+to
+The LFO is applied to what appears next to it which is the instrument's 
+
+1. Pitch ![pitch]
+2. Pulse width ![pulse]
+3. Cutoff ![cutoff]
+
+For example:
+
+Downward LFO on Pitch [![backslash]![pitch]] -> means the pitch will decrease when played
+Upward LFO on Pulse width [![backslash]![pitch]] -> means the pulse width will increase when played
+Alternating LFO on Cutoff [![backslash]![pitch]] -> means the cutoff will increase and decrease when played
 
 **FM Instrument**
 
@@ -221,32 +248,33 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 [stereo_effect]: https://user-images.githubusercontent.com/33520071/229681600-3ae57342-d100-42e7-af26-556c81e48a7a.jpg
 [backslash]: https://user-images.githubusercontent.com/33520071/229681604-0e5e3e14-ba48-4c43-a7d7-bb51ffa39189.jpg
 [cutoff]: https://user-images.githubusercontent.com/33520071/229681605-5e6786f2-d72b-4ca9-b5bd-cec3775115f1.jpg
-[4c0a]: https://user-images.githubusercontent.com/33520071/229681606-192e361d-d4db-4583-89ca-8b5fc99a87c3.jpg
+[side_divide]: https://user-images.githubusercontent.com/33520071/229681606-192e361d-d4db-4583-89ca-8b5fc99a87c3.jpg
 [lfo]: https://user-images.githubusercontent.com/33520071/229681607-0aafd2b9-df1f-4721-97c4-3bd76477167f.jpg
 [lfo_freq]: https://user-images.githubusercontent.com/33520071/229681611-f10f74c3-6cc4-44bf-8db4-e46d26eccd0e.jpg
 [pitch]: https://user-images.githubusercontent.com/33520071/229681612-69e9cac6-7fc5-4c7d-83be-322df63922e7.jpg
 [pattern]: https://user-images.githubusercontent.com/33520071/229681615-04219148-1dbb-4f5a-9e1c-f66a8ee3430f.jpg
 [loop_length]: https://user-images.githubusercontent.com/33520071/229681617-5fefb02c-57ce-4caf-92d9-ac3f74a4ecfc.jpg
 [fine_tune]: https://user-images.githubusercontent.com/33520071/229681620-4e05d251-6156-40a0-9097-4d92060a4021.jpg
-[5e0a]: https://user-images.githubusercontent.com/33520071/229681621-7c4c4df1-5df9-4be7-a685-fe191b55af6c.jpg
+[divide]: https://user-images.githubusercontent.com/33520071/229681621-7c4c4df1-5df9-4be7-a685-fe191b55af6c.jpg
 [record]: https://user-images.githubusercontent.com/33520071/229681625-cf2aa939-64dc-4854-b728-a7de7c0d1a90.jpg
 [mono2]: https://user-images.githubusercontent.com/33520071/229681628-bc95f056-a218-4875-a124-90306b12cacb.jpg
 [equals]: https://user-images.githubusercontent.com/33520071/229681631-90f25dbd-66ff-44ee-8d85-7cda25e452bf.jpg
 [size_color]: https://user-images.githubusercontent.com/33520071/229681632-d2b5db4c-7c3f-4dfe-8e80-f416410fbda5.jpg
 [size_color2]: https://user-images.githubusercontent.com/33520071/229681638-32d18e84-8c65-4c29-b66d-5e9ca1c7e43d.jpg
-[220a]: https://user-images.githubusercontent.com/33520071/229681640-cc249357-c1a1-4e1b-be14-955971eb2f95.jpg
+[squares1]: https://user-images.githubusercontent.com/33520071/229681640-cc249357-c1a1-4e1b-be14-955971eb2f95.jpg
 [sharp]: https://user-images.githubusercontent.com/33520071/229681644-ec6d012e-fb74-4ebd-a6e6-3e65c488d2d7.jpg
 [pulse]: https://user-images.githubusercontent.com/33520071/229681645-cc1d93ef-3e22-40e9-82cb-daf279c860e0.jpg
 [fm]: https://user-images.githubusercontent.com/33520071/229681647-fe36f66e-f408-443c-808a-61affe5a191b.jpg
 [noize]: https://user-images.githubusercontent.com/33520071/229681648-9c47d490-75c8-45cf-87e6-0104195882d6.jpg
 [sample]: https://user-images.githubusercontent.com/33520071/229681649-ba4063d8-708b-47e2-b8d7-4820bb7cc12e.jpg
 [resonance]: https://user-images.githubusercontent.com/33520071/229882478-da07f499-e8e6-46e0-9104-480ef4a2aaf3.jpg
-[280a]: https://user-images.githubusercontent.com/33520071/229681650-29e97eaa-1700-48d3-8202-8152a3bbfb6f.jpg
+[squares2]: https://user-images.githubusercontent.com/33520071/229681650-29e97eaa-1700-48d3-8202-8152a3bbfb6f.jpg
 [top_bracket]: https://user-images.githubusercontent.com/33520071/229681651-6a35b8e5-d4e5-4dfb-bcef-3014f91643ac.jpg
 [offset]: https://user-images.githubusercontent.com/33520071/229681653-f9be9ff3-45f9-40d3-bc9f-bf1c3001abe0.jpg
 [play]: https://user-images.githubusercontent.com/33520071/229681655-cf191adf-5272-4d13-b2ff-1fc9f7acb514.jpg
 [pause]: https://user-images.githubusercontent.com/33520071/229681657-42838c1a-c692-4e06-bf27-e2ab38a4738e.jpg
 [pattern_return]: https://user-images.githubusercontent.com/33520071/229681660-bef9f33b-6215-4f32-bf16-542d337ca1c0.jpg
+[sine]: https://user-images.githubusercontent.com/33520071/229925398-cbe97d59-786e-4d44-9c08-ccbe3224eaa1.jpg
 [volume]: https://user-images.githubusercontent.com/33520071/229681661-4e25f2a5-beb3-403d-9bcf-aab4ca97e9db.jpg
 [forward_slash]: https://user-images.githubusercontent.com/33520071/229681662-cc6de864-a713-4215-b249-0b0be54da731.jpg
 [pattern_length]: https://user-images.githubusercontent.com/33520071/229681663-f6a61b2b-0d93-4a13-be85-0e9b2ef9d002.jpg
