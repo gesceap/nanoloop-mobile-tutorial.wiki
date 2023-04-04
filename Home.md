@@ -18,7 +18,7 @@ The fundamental nanoloop mobile interface based on a 4x4 grid. It is a 16 step s
 
 All aspects of creating sounds comes by using this grid step sequencer.
 
-    IMAGE 4X4 GRID
+![4x4_grid]
 
 #### Help
  
@@ -119,6 +119,8 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 [song_parameters]: https://user-images.githubusercontent.com/33520071/229642409-84b328d9-ab08-42a7-9ad0-786a84275aab.jpg
 [muted_channel_a_instrument]: https://user-images.githubusercontent.com/33520071/229642398-69054226-d001-44f4-a92e-d64e12981927.jpg
 [muted_channel_a_song_parameters]: https://user-images.githubusercontent.com/33520071/229642399-8934cbb3-e898-4066-95b0-34497e498ed4.jpg
+
+[4x4_grid]: https://user-images.githubusercontent.com/33520071/229873533-4e926850-6402-4856-a097-3d0e0019c3ff.jpg
 
 [comment]: <> (Font images)
 
