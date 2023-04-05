@@ -42,9 +42,9 @@ Pausing the patterns will stop them all from playing.
 
 To pause press ![pause]
 
-To play where you left off press ![play]
+To play where you left off in the pattern press ![play]
 
-To play from ![pattern_return]
+To play from the beginning of the patterns press ![pattern_return]
 
 ##### Pattern Length
 ##### Pattern Shift
