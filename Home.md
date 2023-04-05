@@ -34,6 +34,8 @@ By tapping on the pattern mode button ![pattern] you can modify the currently pl
 
 ![step_sequencer] 
 
+Pattern mode is the default when starting. Sometimes it is referred to as live mode.
+
 ##### Notes
 
 Adding a note is done by tapping any square on the pattern grid. the default value is `C`. You can change the note by touching the square on the grid and dragging up or down. 
@@ -42,13 +44,37 @@ Adding a note is done by tapping any square on the pattern grid. the default val
 
 A note will change by semitones/half steps. There is no "flat" symbol and all notes are shown in their "sharp" form by adding a symbol ![sharp]
 
-Therefore a flatted note is equivalent to it's lower sharp form. (i.e. $D\flat = C\sharp = $ ![c]![sharp])
+Therefore a flatted note is equivalent to it's lower sharp form. (i.e. $D\flat = C\sharp =$ ![c]![sharp])
 
 **Note Parameters**
 
+Each parameter for the notes are shown directly below the 4x4 pattern grid. They will change depending on which instrument is chosen for each channel.
+
+    Parameters image below grid
+
+The parameters can be changed on a per step basis by tapping first the parameter then sliding up and down on the note. 
+
+    Parameters changing gif
+
+The changes to the parameters on the note in a pattern apply additively to the global parameter settings for the instrument. For more information read the section about instruments. 
+
 **Random**
 
+To add randomness to any pattern tap multiple times on any parameters, including the notes. This will modify each step randomly.
+
+The more you tap 👇 the more random it becomes.
+
+     Randomness gif 
+
 ***Meta step**
+
+A meta step can be achieved by flicking left or right on a step in a pattern. It shows up as a note which occupies only half of the step in a pattern.
+
+    Meta step images
+
+Meta step plays every other time when a patterns play. All patterns play the left/right step together either in live or song mode. (i.e. a global modulo 2 for every other time patterns play)
+
+When a meta step is on the left it plays the first time, when it is on the right it plays the second time.
 
 ##### Pause
 
@@ -63,7 +89,18 @@ To play where you left off in the pattern press ![play]
 To play from the beginning of the patterns press ![pattern_return]
 
 ##### Pattern Length
+
+A patterns length can be shortened by dragging the ![pattern_length] icon down or up.
+
+    Pattern length gif
+
 ##### Pattern Shift
+
+To shift all notes in a pattern left/right drag ![shift_pattern] down/up respectively.
+
+    Pattern shift gif
+
+
 ##### Shuffle
 ##### Octave
 ##### Copy & Paste
