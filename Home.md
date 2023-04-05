@@ -34,7 +34,25 @@ By tapping on the pattern mode button ![pattern] you can modify the currently pl
 
 ![step_sequencer] 
 
-##### Channels & Patterns
+##### Pause
+
+By default the patterns are all playing. 
+
+Pausing the patterns will stop them all from playing. 
+
+To pause press ![pause]
+
+To play where you left off press ![play]
+
+To play from ![pattern_return]
+
+##### Pattern Length
+##### Pattern Shift
+##### Shuffle
+##### Octave
+##### Copy & Paste
+
+##### Channels
 
 A channel is an organization of sequences for a instrument. You have 8 channels in total which appear below the 4x4 grid at the bottom of the screen with the letters a-h
 
@@ -117,13 +135,6 @@ Adding a note is done by tapping any square on the grid. the default value is `C
 * Note Parameters
 * Random 
 * Meta step
-
-##### Start & Stop
-##### Pattern Length
-##### Pattern Shift
-##### Shuffle
-##### Octave
-##### Copy & Paste
 
 #### Song Mode
 * Creating songs
