@@ -34,6 +34,22 @@ By tapping on the pattern mode button ![pattern] you can modify the currently pl
 
 ![step_sequencer] 
 
+##### Notes
+
+Adding a note is done by tapping any square on the pattern grid. the default value is `C`. You can change the note by touching the square on the grid and dragging up or down. 
+
+    IMAGE NOTES
+
+A note will change by semitones/half steps. There is no "flat" symbol and all notes are shown in their "sharp" form by adding a symbol ![sharp]
+
+Therefore a flatted note is equivalent to it's lower sharp form. (i.e. $D\flat = C\sharp = $ ![c]![sharp])
+
+**Note Parameters**
+
+**Random**
+
+***Meta step**
+
 ##### Pause
 
 By default the patterns are all playing. 
@@ -127,14 +143,6 @@ Choosing noize ![noize] gives you the following parameters in the instrument edi
 ![sample_instrument]
 
 Choosing sample ![sample] gives you the following parameters in the instrument editor
-
-##### Notes
-
-Adding a note is done by tapping any square on the grid. the default value is `C`. You can change the note by touching the square on the grid and dragging up or down. 
-
-* Note Parameters
-* Random 
-* Meta step
 
 #### Song Mode
 * Creating songs
