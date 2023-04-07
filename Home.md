@@ -98,8 +98,7 @@ A patterns length can be shortened by dragging the ![pattern_length] icon down o
 
 To shift all notes in a pattern left/right drag ![shift_pattern] down/up respectively.
 
-    Pattern shift gif
-
+![pattern_shift_gif]
 
 ##### Shuffle
 ##### Octave
@@ -344,4 +343,7 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 [instrument_editor]: https://user-images.githubusercontent.com/33520071/229681673-8a4e12e3-1598-4b7a-b5b3-fe062dd4b291.jpg
 [shift_pattern2]: https://user-images.githubusercontent.com/33520071/229681674-48102665-5348-4b29-a89c-edd1f6a0d1f7.jpg
 
+[comment]: <> (GIFs)
+
+[pattern_shift_gif]: https://user-images.githubusercontent.com/33520071/230663496-f468c0b5-efee-4c2b-ab18-a4598393b4f0.gif
 
