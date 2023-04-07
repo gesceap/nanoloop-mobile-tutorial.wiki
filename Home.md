@@ -54,7 +54,7 @@ Each parameter for the notes are shown directly below the 4x4 pattern grid. They
 
 The parameters can be changed on a per step basis by tapping first the parameter then sliding up and down on the note. 
 
-    Parameters changing gif
+![parameters_changing_gif]
 
 The changes to the parameters on the note in a pattern apply additively to the global parameter settings for the instrument. For more information read the section about instruments. 
 
@@ -92,7 +92,7 @@ To play from the beginning of the patterns press ![pattern_return]
 
 A patterns length can be shortened by dragging the ![pattern_length] icon down or up.
 
-    Pattern length gif
+![pattern_length_gif]
 
 ##### Pattern Shift
 
@@ -346,4 +346,5 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 [comment]: <> (GIFs)
 
 [pattern_shift_gif]: https://user-images.githubusercontent.com/33520071/230663496-f468c0b5-efee-4c2b-ab18-a4598393b4f0.gif
-
+[pattern_length_gif]: https://user-images.githubusercontent.com/33520071/230664029-c55ba576-b0f9-441b-a1e6-3b3e8757d233.gif
+[parameters_changing_gif]: https://user-images.githubusercontent.com/33520071/230664731-b9b2f194-cb53-453c-a6fc-edceb9bd9951.gif
