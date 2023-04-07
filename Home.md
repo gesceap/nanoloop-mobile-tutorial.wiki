@@ -101,8 +101,22 @@ To shift all notes in a pattern left/right drag ![shift_pattern] down/up respect
 ![pattern_shift_gif]
 
 ##### Shuffle
+
+A shuffle can be added to any pattern by swiping up and down the ![dot] on the left of the pattern grid. It can change values from `.` which is `0` up to `1.0` by tenth intervals `[0.0, 0.1, 0.2, 0.3 ... 1.0]`
+
+Shuffle moves every other 16th step forward a fraction of a step whereas `1.0` would shift the note to the next step.
+
 ##### Octave
+
+The octave of all the notes can be shifted up or down by swiping the `0` on the bottom right of the grid up or down. The range is from `-4` to `4` meaning four octaves lower or four octaves higher respectively.
+
 ##### Copy & Paste
+
+Copy and paste can happen on a pattern or a channel. 
+
+When copying a pattern, you copy all notes and parameters for that pattern
+
+When copying a channel, you copy all patterns, parameters and instrument for that channel.
 
 ##### Channels
 
