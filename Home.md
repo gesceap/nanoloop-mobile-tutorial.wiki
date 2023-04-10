@@ -76,6 +76,8 @@ Meta step plays every other time when a patterns play. All patterns play the lef
 
 When a meta step is on the left it plays the first time, when it is on the right it plays the second time.
 
+Meta step is not available on older versions of Nanoloop.
+
 ##### Pause
 
 By default the patterns are all playing. 
@@ -182,17 +184,43 @@ For example:
 
 Choosing FM (frequency modulation) ![fm] gives you the following parameters in the instrument editor
 
+1. Volume ![volume]
+2. Attack ![forward_slash]
+3. Decay ![backslash]
+4. LFO ![lfo]
+5. LFO Frequency ![lfo_freq]
+6. Modulation ![cutoff]
+7. Modulation Frequency ![fm]
+8. Amplitude Modulation ![resonance]
+
+(8) may not be available on older versions of Nanoloop
+
 **Noise instrument**
 
 ![noize_instrument]
 
 Choosing noize ![noize] gives you the following parameters in the instrument editor
 
+1. Volume ![volume]
+2. Attack ![forward_slash]
+3. Decay ![backslash]
+4. LFO ![lfo]
+5. LFO Frequency ![lfo_freq]
+6. Phase ![noize]
+
 **Sample instrument**
 
 ![sample_instrument]
 
 Choosing sample ![sample] gives you the following parameters in the instrument editor
+
+1. Volume ![volume]
+2. Attack ![forward_slash]
+3. Decay ![backslash]
+4. Offset ![offset]
+5. Loop Length ![loop_length]
+6. Fine Tune ![fine_tune]
+7. Base Note ![pitch]
 
 #### Song Mode
 * Creating songs
