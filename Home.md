@@ -136,12 +136,11 @@ To choose the instrument for the channel, tap the channel then tap the instrumen
 
 Instruments are associated to a channel, there are four types of instruments to choose from:
 
-1. Pulse wave ![pulse]
-2. FM ![fm]
-3. Noize ![noize]
-4. Sample ![sample]
+|Instrument|Pulse wave|FM|Noize|Sample|
+|-|-|-|-|-|
+|Image|![pulse]|![fm]|![noize]|![sample]|
 
-Tap the instrument in the upper right hand corner to change the types 
+Tap the instrument in the upper left hand corner to change the types 
 
 **Pulse wave instrument**
 
@@ -149,34 +148,32 @@ Tap the instrument in the upper right hand corner to change the types
 
 Choosing the pulse wave ![pulse] gives you the following parameters in the instrument editor
 
-1. Volume ![volume]
-2. Attack ![forward_slash]
-3. Decay ![backslash]
-4. LFO ![lfo]
-5. LFO Frequency ![lfo_freq]
-6. Cutoff ![cutoff]
-7. Pulse width ![pulse]
-8. Resonance ![resonance]
+|Volume|Attack|Decay|LFO|LFO Frequency|Cutoff|Pulse width|Resonance|
+|-|-|-|-|-|-|-|-|
+|![volume]|![forward_slash]|![backslash]|![lfo]|![lfo_freq]|![cutoff]|![pulse]|![resonance]| 
 
 Slide them up and down the change the global instrument parameters. 
 
-The LFO ![lfo] and LFO Frequency ![lfo_freq] apply to the LFO chosen above the main window
+The `LFO` and `LFO Frequency` apply to the `LFO Shape` chosen above the instrument window
 
-1. Downward ![backslash]
-2. Upward ![forward_slash]
-3. Alternating ![sine]
+|LFO Shape|Downward|Upward|Alternating|
+|-|-|-|-|
+|Image|![backslash]|![forward_slash]|![sine]|
 
-The LFO is applied to what appears next to it which is the instrument's 
+The `LFO shape` is applied to what appears next to it in the instrument. Holding down on the icon shows the associated hints.
 
-1. Pitch ![pitch]
-2. Pulse width ![pulse]
-3. Cutoff ![cutoff]
+|LFO Shape|Pitch|Pulse width|Cutoff|
+|-|-|-|-|
+|Image|![pitch]|![pulse]|![cutoff]|
+|Hint|`lfo -> pitch`|`lfo -> pwm`|`lfo -> cutoff`|
 
 For example:
 
-* Downward LFO on Pitch [![backslash]![pitch]] means the pitch will decrease when played
-* Upward LFO on Pulse width [![forward_slash]![pulse]] means the pulse width will increase when played
-* Alternating LFO on Cutoff [![sine]![cutoff]] means the cutoff will increase and decrease when played
+||LFO Shape|Used with|Produces|
+|-|-|-|-|
+|Downward|![backslash]|![pitch]|Decreasing pitch when played|
+|Upward|![forward_slash]|![pulse]|Increasing pulse width when played|
+|Alternating|![sine]|![cutoff]|Alternating cutoff will increase and decrease when played|
 
 **FM Instrument**
 
