@@ -135,7 +135,7 @@ A channel is an organization of sequences for a instrument. You have 8 channels 
 
 To rename the letter just hold down 👇 the channel letter and a keypad will show up. You can choose a different letter.
 
-    IMAGE RENAME 
+![rename_gif]
 
 ###### Instruments
 
@@ -394,3 +394,4 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 [pattern_shift_gif]: https://user-images.githubusercontent.com/33520071/230663496-f468c0b5-efee-4c2b-ab18-a4598393b4f0.gif
 [pattern_length_gif]: https://user-images.githubusercontent.com/33520071/230664029-c55ba576-b0f9-441b-a1e6-3b3e8757d233.gif
 [parameters_changing_gif]: https://user-images.githubusercontent.com/33520071/230664731-b9b2f194-cb53-453c-a6fc-edceb9bd9951.gif
+[rename_gif]: https://user-images.githubusercontent.com/33520071/231287137-e949ef79-967d-4b02-95a9-e4ca5c2d23e0.gif
