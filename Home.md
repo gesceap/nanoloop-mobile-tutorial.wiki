@@ -201,12 +201,9 @@ Choosing FM (frequency modulation) ![fm] gives you the following parameters in t
 
 Choosing noize ![noize] gives you the following parameters in the instrument editor
 
-1. Volume ![volume]
-2. Attack ![forward_slash]
-3. Decay ![backslash]
-4. LFO ![lfo]
-5. LFO Frequency ![lfo_freq]
-6. Phase ![noize]
+|Volume|Attack|Decay|LFO|LFO Frequency|Phase|
+|-|-|-|-|-|-|
+|![volume]|![forward_slash]|![backslash]|![lfo]|![lfo_freq]|![noize]|
 
 **Sample instrument**
 
@@ -214,13 +211,13 @@ Choosing noize ![noize] gives you the following parameters in the instrument edi
 
 Choosing sample ![sample] gives you the following parameters in the instrument editor
 
-1. Volume ![volume]
-2. Attack ![forward_slash]
-3. Decay ![backslash]
-4. Offset ![offset]
-5. Loop Length ![loop_length]
-6. Fine Tune ![fine_tune]
-7. Base Note ![pitch]
+|Volume|Attack|Decay|Offset|Loop Length|Fine Tune|Base Note| 
+|![volume]![forward_slash]
+![backslash]
+![offset]
+![loop_length]
+![fine_tune]
+![pitch]
 
 #### Song Mode
 * Creating songs
