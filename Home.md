@@ -188,16 +188,12 @@ For example:
 
 Choosing FM (frequency modulation) ![fm] gives you the following parameters in the instrument editor
 
-1. Volume ![volume]
-2. Attack ![forward_slash]
-3. Decay ![backslash]
-4. LFO ![lfo]
-5. LFO Frequency ![lfo_freq]
-6. Modulation ![cutoff]
-7. Modulation Frequency ![fm]
-8. Amplitude Modulation ![resonance]
+|Volume|Attack|Decay|LFO|LFO Frequency|Modulation|Modulation Frequency|Amplitude Modulation|
+|-|-|-|-|-|-|-|-|
+|![volume]|![forward_slash]|![backslash]|![lfo]|![lfo_freq]|![cutoff]|![fm]|![resonance]|
 
-(8) may not be available on older versions of Nanoloop
+
+`Amplitude Modulation` may not be available on older versions of Nanoloop.
 
 **Noise instrument**
 
