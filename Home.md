@@ -42,9 +42,14 @@ Adding a note is done by tapping any square on the pattern grid. the default val
 
     IMAGE NOTES
 
-A note will change by semitones/half steps. There is no "flat" symbol and all notes are shown in their "sharp" form by adding a symbol ![sharp]
+A note will change by semitones/half steps. There is no "flat" symbol and all notes are shown in their "sharp" form by adding a symbol ![sharp].
 
-Therefore a flatted note is equivalent to it's lower sharp form. (i.e. $D\flat = C\sharp =$ ![c]![sharp])
+Here are some examples:
+
+|Example|Flatted|Sharped|Nanoloop|
+|-|-|-|-|
+|Note|$D\flat$|$C\sharp$|![c]![sharp]|
+|Note|$A\flat$|$G\sharp$|![g]![sharp]|
 
 **Note Parameters**
 
@@ -66,7 +71,7 @@ The more you tap 👇 the more random it becomes.
 
      Randomness gif 
 
-***Meta step**
+**Meta step**
 
 A meta step can be achieved by flicking left or right on a step in a pattern. It shows up as a note which occupies only half of the step in a pattern.
 
@@ -78,17 +83,19 @@ When a meta step is on the left it plays the first time, when it is on the right
 
 Meta step is not available on older versions of Nanoloop.
 
-##### Pause
+##### Pause & Play
 
-By default the patterns are all playing. 
+By default the patterns are all playing.
 
 Pausing the patterns will stop them all from playing. 
 
-To pause press ![pause]
+|Button|Meaning|
+|-|-|
+|![pause]|Pause the pattern|
+|![play]|Play the pattern where you paused it|
+|![pattern_return]|Return the pattern to the beginning|
 
-To play where you left off in the pattern press ![play]
-
-To play from the beginning of the patterns press ![pattern_return]
+Returning the pattern to the beginning does not start it. You still will have to press `play`.
 
 ##### Pattern Length
 
