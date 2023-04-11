@@ -211,13 +211,9 @@ Choosing noize ![noize] gives you the following parameters in the instrument edi
 
 Choosing sample ![sample] gives you the following parameters in the instrument editor
 
-|Volume|Attack|Decay|Offset|Loop Length|Fine Tune|Base Note| 
-|![volume]![forward_slash]
-![backslash]
-![offset]
-![loop_length]
-![fine_tune]
-![pitch]
+|Volume|Attack|Decay|Offset|Loop Length|Fine Tune|Base Note|
+|-|-|-|-|-|-|-|
+|![volume]|![forward_slash]|![backslash]|![offset]|![loop_length]|![fine_tune]|![pitch]|
 
 #### Song Mode
 * Creating songs
