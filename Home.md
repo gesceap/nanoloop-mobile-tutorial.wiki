@@ -55,7 +55,7 @@ Here are some examples:
 
 Each parameter for the notes are shown directly below the 4x4 pattern grid. They will change depending on which instrument is chosen for each channel.
 
-    Parameters image below grid
+Check out the instruments section to learn more about specific parameters.
 
 The parameters can be changed on a per step basis by tapping first the parameter then sliding up and down on the note. 
 
@@ -216,15 +216,15 @@ Choosing sample ![sample] gives you the following parameters in the instrument e
 |![volume]|![forward_slash]|![backslash]|![offset]|![loop_length]|![fine_tune]|![pitch]|
 
 #### Song Mode
-* Creating songs
-  * Numbers in Channels 
-    * Highlight loop
-    * Copy & Paste
-  * Instruments 
-    * FM / Square / Noize / Sample
-    * Global vs Local
-      * Global instrument parameters 
-      * Local note parameters
+
+##### Pages & Cursors
+
+##### Composing
+
+##### Looping
+
+##### Copy & Paste
+
 
 #### Additional features
 * Bank mode
