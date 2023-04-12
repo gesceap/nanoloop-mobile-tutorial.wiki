@@ -131,7 +131,8 @@ When copying a channel, you copy all patterns, parameters and instrument for tha
 
 A channel is an organization of sequences for a instrument. You have 8 channels in total which appear below the 4x4 grid at the bottom of the screen with the letters a-h
 
-![a]![b]![c]![d]![e]![f]![g]![h]
+|![a]|![b]|![c]|![d]|![e]|![f]|![g]|![h]|
+|-|-|-|-|-|-|-|-|
 
 To rename the letter just hold down 👇 the channel letter and a keypad will show up. You can choose a different letter.
 
