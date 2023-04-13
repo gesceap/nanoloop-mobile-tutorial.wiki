@@ -63,6 +63,12 @@ The parameters can be changed on a per step basis by tapping first the parameter
 
 The changes to the parameters on the note in a pattern apply additively to the global parameter settings for the instrument. For more information read the section about instruments. 
 
+**Muting & Cutting**
+
+A note can be muted by taking the volume down to zero which changes the note to a equals symbol ![equals]
+
+This has the additional effect of muting all notes playing in that channel when the step plays.
+
 **Random**
 
 To add randomness to any pattern tap multiple times on any parameters, including the notes. This will modify each step randomly.
@@ -218,14 +224,65 @@ Choosing sample ![sample] gives you the following parameters in the instrument e
 
 #### Song Mode
 
-##### Pages & Cursors
+Song mode can be used by pressing the button ![song_mode]
+
+You will be shown the following screen 
+
+![song_editor]
+
+You can see a few things in this screen.
+
+There is a sequence editor which is made of eight rows, one for each channel.
+
+|Channel|![a]|![b]|![c]|![d]|![e]|![f]|![g]|![h]|
+|-|-|-|-|-|-|-|-|-|
+| |![minus]|![minus]|![minus]|![minus]|![minus]|![minus]|![minus]|![minus]|
+
+Below the sequence editor is the following buttons
+
+|Page Up|Page Down|Paste|Loop Play|Play|Stop|Pattern|Empty|
+|-|-|-|-|-|-|-|-|
+| | |![paste_sequences]|![loop_play]|![play]|![stop]|![pattern]|![minus]|
+
+Below that are the numbers for the sequences.
+
+|![1]|![2]|![3]|![4]|![5]|![6]|![7]|![8]|
+|-|-|-|-|-|-|-|-|
 
 ##### Composing
+
+There are eight channels in nanoloop, and in song mode there are eight columns.
+
+The eight columns represent each one of the channels, and the number below the sequence editor
+
+By tapping any channel, the cursor becomes orange, you can then tap one of the sequence numbers on the bottom of the screen to add a pattern sequence in that channel.
+
+For example; if I have two sequences in channel `a` and four in channel `b`, I could play them all together in song mode by repeating channel `a` twice and `b` once by making the following sequence
+
+```
+  1  1  -  -  -  -  -  -
+  2  2  -  -  -  -  -  -
+  1  3  -  -  -  -  -  -
+  2  4  -  -  -  -  -  -
+```
 
 ##### Looping
 
 ##### Copy & Paste
 
+##### Pages & Cursors
+
+A page is the pattern sequence of all channels. What you see in song mode.
+
+There are 16 pages you can use to make a song.
+
+On the upper left of the pattern sequence window, there are up two three number that are shown
+
+1. The white number is the page which you see.
+2. The green number is the page where the song is playing.
+3. The pink number is the page where a loop is set.
+
+The order of the numbers is not fixed.
 
 #### Additional features
 * Bank mode
@@ -359,7 +416,7 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 [noize]: https://user-images.githubusercontent.com/33520071/229681648-9c47d490-75c8-45cf-87e6-0104195882d6.jpg
 [sample]: https://user-images.githubusercontent.com/33520071/229681649-ba4063d8-708b-47e2-b8d7-4820bb7cc12e.jpg
 [resonance]: https://user-images.githubusercontent.com/33520071/229882478-da07f499-e8e6-46e0-9104-480ef4a2aaf3.jpg
-[squares2]: https://user-images.githubusercontent.com/33520071/229681650-29e97eaa-1700-48d3-8202-8152a3bbfb6f.jpg
+[paste_sequences]: https://user-images.githubusercontent.com/33520071/229681650-29e97eaa-1700-48d3-8202-8152a3bbfb6f.jpg
 [top_bracket]: https://user-images.githubusercontent.com/33520071/229681651-6a35b8e5-d4e5-4dfb-bcef-3014f91643ac.jpg
 [offset]: https://user-images.githubusercontent.com/33520071/229681653-f9be9ff3-45f9-40d3-bc9f-bf1c3001abe0.jpg
 [play]: https://user-images.githubusercontent.com/33520071/229681655-cf191adf-5272-4d13-b2ff-1fc9f7acb514.jpg
@@ -378,6 +435,7 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 [song_editor]: https://user-images.githubusercontent.com/33520071/229681672-0a1f9dfb-539f-4cca-8375-2ddf39ff06f5.jpg
 [instrument_editor]: https://user-images.githubusercontent.com/33520071/229681673-8a4e12e3-1598-4b7a-b5b3-fe062dd4b291.jpg
 [shift_pattern2]: https://user-images.githubusercontent.com/33520071/229681674-48102665-5348-4b29-a89c-edd1f6a0d1f7.jpg
+[song_mode]: https://user-images.githubusercontent.com/33520071/231838660-79960f5b-979a-47ff-a73b-dc288b92dff3.png
 
 [comment]: <> (GIFs)
 
