@@ -268,6 +268,10 @@ For example; if I have two sequences in channel `a` and four in channel `b`, I c
 
 ##### Looping
 
+To loop a section in song mode, tap and drag the section in the page that you want to loop. It will turn pink.
+
+Then push the loop play button ![loop_play]
+
 ##### Copy & Paste
 
 ##### Pages & Cursors
