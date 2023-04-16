@@ -242,7 +242,7 @@ Below the sequence editor is the following buttons
 
 |Page Up|Page Down|Paste|Loop Play|Play|Stop|Pattern|Empty|
 |-|-|-|-|-|-|-|-|
-| | |![paste_sequences]|![loop_play]|![play]|![stop]|![pattern]|![minus]|
+| | |![paste_song_mode]|![loop_play]|![play]|![stop]|![pattern]|![minus]|
 
 Below that are the numbers for the sequences.
 
