@@ -268,11 +268,15 @@ For example; if I have two sequences in channel `a` and four in channel `b`, I c
 
 ##### Looping
 
-To loop a section in song mode, tap and drag the section in the page that you want to loop. It will turn pink.
+To loop a section in song mode, tap and drag the section in the page of the song editor that you want to loop. It will turn pink.
 
 Then push the loop play button ![loop_play]
 
 ##### Copy & Paste
+
+If you select a section to loop play in the song editor, it is automatically copied. 
+
+Tap the row in the song editor where you want to paste the selected loop and press the paste button ![paste_song_mode] below the song editor.
 
 ##### Pages & Cursors
 
@@ -420,7 +424,7 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 [noize]: https://user-images.githubusercontent.com/33520071/229681648-9c47d490-75c8-45cf-87e6-0104195882d6.jpg
 [sample]: https://user-images.githubusercontent.com/33520071/229681649-ba4063d8-708b-47e2-b8d7-4820bb7cc12e.jpg
 [resonance]: https://user-images.githubusercontent.com/33520071/229882478-da07f499-e8e6-46e0-9104-480ef4a2aaf3.jpg
-[paste_sequences]: https://user-images.githubusercontent.com/33520071/229681650-29e97eaa-1700-48d3-8202-8152a3bbfb6f.jpg
+[paste_song_mode]: https://user-images.githubusercontent.com/33520071/229681650-29e97eaa-1700-48d3-8202-8152a3bbfb6f.jpg
 [top_bracket]: https://user-images.githubusercontent.com/33520071/229681651-6a35b8e5-d4e5-4dfb-bcef-3014f91643ac.jpg
 [offset]: https://user-images.githubusercontent.com/33520071/229681653-f9be9ff3-45f9-40d3-bc9f-bf1c3001abe0.jpg
 [play]: https://user-images.githubusercontent.com/33520071/229681655-cf191adf-5272-4d13-b2ff-1fc9f7acb514.jpg
