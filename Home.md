@@ -303,9 +303,12 @@ On the upper left of the pattern sequence window, there are up two three number 
 The order of the numbers is not fixed.
 
 #### Additional features
-* Bank mode
- * Instruments per bank
- * One sample only 
+
+##### Bank mode
+
+Bank mode allows a single channel to have up to four instruments. It also allows you to use up to sixteen patterns.
+
+When using a sample in one of the channels in bank mode, only that sample can be used in any one of the banks.
 
 ## Advanced Topics
 
@@ -313,14 +316,19 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 
 ### Synth programming
 
-* Monophonic
-* Polyphonic
-* Detuning and “Arp-like Chords”
+#### Monophonic
+#### Polyphonic
+##### Arp chords
+#### Detuning
 
 ### Bass programming
 
-* FM and Square
-* Layering & Detune 
+Bass programming can be done using any instrument type. You can get very good bass sounds by layering or simply using step based parameter changes.
+
+#### FM
+#### Pulse
+#### Samples
+#### Layering & Detune 
 
 ### Wave programming
 
