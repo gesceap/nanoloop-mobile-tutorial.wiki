@@ -36,7 +36,7 @@ By pressing the white or black mode it will change the interface default colors.
 
 |Color|White|Black|
 |-|-|-|
-|![white_mode]|![black_mode]|
+||![white_mode]|![black_mode]|
 
 #### Pattern Mode
 
