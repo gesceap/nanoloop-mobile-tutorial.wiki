@@ -30,7 +30,13 @@ If at any time you need more details about a button just tap and hold for tips t
 
 #### Size & Color
 
-By pressing the 
+By pressing the ![size_color_menu] button you can change the size of the text by pressing `size +` ![plus] to increase or `size -` ![minus] to decrease.
+
+By pressing the white or black mode it will change the interface default colors. It is global app setting.
+
+|Color|White|Black|
+|-|-|-|
+|![white_mode]|![black_mode]|
 
 #### Pattern Mode
 
@@ -395,6 +401,7 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 [y]: https://user-images.githubusercontent.com/33520071/229681717-5f4e9364-6378-4d02-9643-e46bc509d016.jpg
 [z]: https://user-images.githubusercontent.com/33520071/229681720-42435ce0-ba8b-4280-9f9c-b3c39f3b4517.jpg
 
+[size_color_menu]: https://user-images.githubusercontent.com/33520071/232339497-903a60f3-2cb4-4eca-829b-42cab42c9fb3.png
 [low_bracket]: https://user-images.githubusercontent.com/33520071/229681582-e5c4e86c-3c20-4a0c-a863-832aa70ecab0.jpg
 [plus]: https://user-images.githubusercontent.com/33520071/229681583-9188f145-66d1-4629-ba0b-3e48c77036cd.jpg
 [loop_play]: https://user-images.githubusercontent.com/33520071/229681584-bd3d72c2-9332-45c5-9fd9-c16356cc7704.jpg
