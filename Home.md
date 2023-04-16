@@ -323,17 +323,27 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 * Layering & Detune 
 
 ### Wave programming
-  * Importing, Loading & Recording
-  * Note looping
+
+#### Importing, Loading & Recording
+#### Note looping
+
 ### Drum Programming
 
-* Synthesis
-* Samples
-  * Loops
-  * Stabs
+There are two main methodologies to program drums, using wave `synthesis` or wave `samples`.
+
+#### Synthesis
+
+Drum programming using wave synthesis takes advantage of the instruments types available to create drum like sounds to use in the patterns.
+
+#### Samples
+
+Drum programming using wave samples takes advantage of loading pre-recorded waves into a instrument to create drum patterns.
+
+For example, you can load a wav with drum loops or drum stabs into an sample instrument. Drum loops would be a continuous recorded drum loop from a recording, something like a classic drum break. Stabs would be single sounds one after another such as bass drum, snare drum, hihat.
 
 ### Effects
-Nanoloop comes with no built in effects and no way to apply any effects to channels. Therefore to create certain types of effects you have to use multiple channels, samples, or other tricks to create them.
+
+There are no built in effects and no way to apply any effects to channels. Therefore to create certain types of effects you have to use multiple channels, samples, or other tricks to create them.
 
 #### Chorus
 
