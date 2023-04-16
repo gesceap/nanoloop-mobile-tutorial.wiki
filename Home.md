@@ -20,14 +20,6 @@ All aspects of creating sounds comes by using this grid step sequencer.
 
 ![4x4_grid]
 
-#### Help
- 
-To get help use the `?` Menu by tapping ![?] 
-
-It will display a good overview of the app and how to get started.
-
-If at any time you need more details about a button just tap and hold for tips to be displayed.
-
 #### Size & Color
 
 By pressing the ![size_color_menu] button you can change the size of the text by pressing `size +` ![plus] to increase or `size -` ![minus] to decrease.
@@ -37,6 +29,14 @@ By pressing the white or black mode it will change the interface default colors.
 |Color|White|Black|
 |-|-|-|
 ||![white_mode]|![black_mode]|
+
+#### Help
+ 
+To get help use the `?` Menu by tapping ![?] 
+
+It will display a good overview of the app and how to get started.
+
+If at any time you need more details about a button just tap and hold for tips to be displayed.
 
 #### Pattern Mode
 
@@ -343,7 +343,7 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 
 [black_mode]: https://user-images.githubusercontent.com/33520071/229642393-e2a49bab-db84-4c24-857d-56a56e38debd.jpg
 [white_mode]: https://user-images.githubusercontent.com/33520071/229642411-cb0fb691-31d3-4e01-a9cc-f04cf2e2ee1e.jpg
-[file_menu]: https://user-images.githubusercontent.com/33520071/229642395-26a6277a-73d3-4fae-addc-d1dc3bf302b7.jpg
+[file_menu_screen]: https://user-images.githubusercontent.com/33520071/229642395-26a6277a-73d3-4fae-addc-d1dc3bf302b7.jpg
 [fm_instrument]: https://user-images.githubusercontent.com/33520071/229642396-9c96603d-6577-4de6-bd51-b731c3ef9a27.jpg
 [noize_instrument]: https://user-images.githubusercontent.com/33520071/229642402-efb2dabe-0cf3-4eb7-81cc-c69e17cd32e3.jpg
 [pulse_wave_instrument]: https://user-images.githubusercontent.com/33520071/229642403-9807404b-a219-44eb-b694-6bb02e931769.jpg
