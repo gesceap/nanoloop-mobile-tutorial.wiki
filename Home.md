@@ -333,11 +333,23 @@ Let's go over some more advanced topics of the nanoloop mobile app.
   * Stabs
 
 ### Effects
+Nanoloop comes with no built in effects and no way to apply any effects to channels. Therefore to create certain types of effects you have to use multiple channels, samples, or other tricks to create them.
 
-* Chorus
-* Delay
-* Flanger
-* Distortion
+#### Chorus
+
+A chorus effect can be produced by playing two channels with slightly different pitch settings.
+
+#### Delay
+
+A delay effect can be produced by playing the same note at repetitive intervals and changing the note parameters in a sequence such as volume or cutoff.
+
+#### Flanger
+
+A flanger effect can be produced by playing two channels as the same time with the same sample with one having a slightly different pitch setting, specifically fine tune.
+
+#### Distortion
+
+A distortion effect can be produced only by exporting at a instrument or sample at a high volume and then reimporting the new sample into a channel.
 
 [comment]: <> (Screen shots reference images)
 
