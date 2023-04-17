@@ -22,13 +22,19 @@ All aspects of creating sounds comes by using this grid step sequencer.
 
 #### Size & Color
 
-By pressing the ![size_color_menu] button you can change the size of the text by pressing `size +` ![plus] to increase or `size -` ![minus] to decrease.
+By pressing the ![size_color_menu] button you can change the size of the text. The default value is `96` which will change if you increase or decrease.
 
-By pressing the white or black mode it will change the interface default colors. It is global app setting.
+|Decrease Text Size|Increase Text Size|
+|-|-|
+|![s]![i]![z]![e]![minus]|![s]![i]![z]![e]![plus]|
 
-|Color|White|Black|
+By pressing the black or white mode it will change the interface default colors. 
+
+|Color|black|white|
 |-|-|-|
-||![white_mode]|![black_mode]|
+|Screen|![black_mode]|![white_mode]|
+
+Both `size` and `color` are a global app setting.
 
 #### Help
  
@@ -166,9 +172,9 @@ Instruments are associated to a channel, there are four types of instruments to 
 
 Tap the instrument in the upper left hand corner to change the types 
 
-**Pulse wave instrument**
-
-![pulse_wave_instrument]
+|**Pulse wave instrument**|
+|-|
+|![pulse_wave_instrument]|
 
 Choosing the pulse wave ![pulse] gives you the following parameters in the instrument editor
 
@@ -199,9 +205,9 @@ For example:
 |Upward|![forward_slash]|![pulse]|Increasing pulse width when played|
 |Alternating|![sine]|![cutoff]|Alternating cutoff will increase and decrease when played|
 
-**FM Instrument**
-
-![fm_instrument]
+|**FM Instrument**|
+|-|
+|![fm_instrument]|
 
 Choosing FM (frequency modulation) ![fm] gives you the following parameters in the instrument editor
 
@@ -212,9 +218,9 @@ Choosing FM (frequency modulation) ![fm] gives you the following parameters in t
 
 `Amplitude Modulation` may not be available on older versions of Nanoloop.
 
-**Noise instrument**
-
-![noize_instrument]
+|**Noise instrument**|
+|-|
+|![noize_instrument]|
 
 Choosing noize ![noize] gives you the following parameters in the instrument editor
 
@@ -222,9 +228,9 @@ Choosing noize ![noize] gives you the following parameters in the instrument edi
 |-|-|-|-|-|-|
 |![volume]|![forward_slash]|![backslash]|![lfo]|![lfo_freq]|![noize]|
 
-**Sample instrument**
-
-![sample_instrument]
+|**Sample instrument**|
+|-|
+|![sample_instrument]|
 
 Choosing sample ![sample] gives you the following parameters in the instrument editor
 
