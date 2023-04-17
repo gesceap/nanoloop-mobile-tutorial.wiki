@@ -205,6 +205,8 @@ For example:
 |Upward|![forward_slash]|![pulse]|Increasing pulse width when played|
 |Alternating|![sine]|![cutoff]|Alternating cutoff will increase and decrease when played|
 
+    TODO ADD POLY NOTES
+
 |**FM Instrument**|
 |-|
 |![fm_instrument]|
@@ -215,8 +217,9 @@ Choosing FM (frequency modulation) ![fm] gives you the following parameters in t
 |-|-|-|-|-|-|-|-|
 |![volume]|![forward_slash]|![backslash]|![lfo]|![lfo_freq]|![cutoff]|![fm]|![resonance]|
 
-
 `Amplitude Modulation` may not be available on older versions of Nanoloop.
+
+    TODO COPY FROM OTHER INSTRUMENT AND UPDATE
 
 |**Noise instrument**|
 |-|
@@ -228,6 +231,8 @@ Choosing noize ![noize] gives you the following parameters in the instrument edi
 |-|-|-|-|-|-|
 |![volume]|![forward_slash]|![backslash]|![lfo]|![lfo_freq]|![noize]|
 
+    TODO COPY FROM OTHER INSTRUMENT AND UPDATE
+
 |**Sample instrument**|
 |-|
 |![sample_instrument]|
@@ -237,6 +242,8 @@ Choosing sample ![sample] gives you the following parameters in the instrument e
 |Volume|Attack|Decay|Offset|Loop Length|Fine Tune|Base Note|
 |-|-|-|-|-|-|-|
 |![volume]|![forward_slash]|![backslash]|![offset]|![loop_length]|![fine_tune]|![pitch]|
+
+    TODO COPY FROM OTHER INSTRUMENT AND UPDATE
 
 #### Song Mode
 
