@@ -323,6 +323,16 @@ Bank mode allows a single channel to have up to four instruments. It also allows
 
 When using a sample in one of the channels in bank mode, only that sample can be used in any one of the banks.
 
+To turn on bank mode tap and hold any pattern and press `banks`.
+
+    Bank mode enable gif
+
+You will then see the patterns split into two sections, pattern numbers and banks.
+
+|Pattern|Pattern|Pattern|Pattern|Bank|Bank|Bank|Bank|
+|-|-|-|-|-|-|-|-|
+|![1]|![2]|![3]|![4]|![upper_a]|![upper_b]|![upper_c]|![upper_d]|
+
 ## Advanced Topics
 
 Let's go over some more advanced topics of the nanoloop mobile app.
