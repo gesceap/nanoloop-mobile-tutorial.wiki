@@ -199,11 +199,11 @@ The `LFO shape` is applied to what appears next to it in the instrument. Holding
 
 For example:
 
-||LFO Shape|Used with|Produces|
+|LFO Shape Name|LFO Shape|Used with|Produces|
 |-|-|-|-|
-|Downward|![backslash]|![pitch]|Decreasing pitch when played|
-|Upward|![forward_slash]|![pulse]|Increasing pulse width when played|
-|Alternating|![sine]|![cutoff]|Alternating cutoff will increase and decrease when played|
+|Down|![backslash]|![pitch]|Decreasing pitch when played|
+|Up|![forward_slash]|![pulse]|Increasing pulse width when played|
+|Sine|![sine]|![cutoff]|Alternating cutoff will increase and decrease when played|
 
     TODO ADD POLY NOTES
 
@@ -234,11 +234,11 @@ The `LFO shape` is applied to what appears next to it in the instrument. Holding
 
 For example:
 
-||LFO Shape|Used with|Produces|
+|LFO Shape Name|LFO Shape|Used with|Produces|
 |-|-|-|-|
-|Downward|![backslash]|![pitch]|Decreasing pitch when played|
-|Upward|![forward_slash]|![fm]|Increasing modulation frequency when played|
-|Alternating|![sine]|![cutoff]|Alternating modulation will increase and decrease when played|
+|Down|![backslash]|![pitch]|Decreasing pitch when played|
+|Up|![forward_slash]|![fm]|Increasing modulation frequency when played|
+|Sine|![sine]|![cutoff]|Alternating modulation will increase and decrease when played|
 
     TODO ADD POLY NOTES
 
@@ -252,7 +252,32 @@ Choosing noize ![noize] gives you the following parameters in the instrument edi
 |-|-|-|-|-|-|
 |![volume]|![forward_slash]|![backslash]|![lfo]|![lfo_freq]|![noize]|
 
-    TODO COPY FROM OTHER INSTRUMENT AND UPDATE
+The `LFO` and `LFO Frequency` apply to the `LFO Shape` chosen above the instrument window
+
+|LFO Shape|Downward|Upward|Alternating|
+|-|-|-|-|
+|Image|![backslash]|![forward_slash]|![sine]|
+
+The `LFO shape` is applied to what appears next to it in the instrument. Holding down on the icon shows the associated hints.
+
+|LFO Shape|Pitch|
+|-|-|-|-|
+|Image|![pitch]|
+|Hint|`lfo -> pitch`|
+
+For example:
+
+|LFO Shape Name|LFO Shape|Used with|Produces|
+|-|-|-|-|
+|Down|![backslash]|![pitch]|Decreasing pitch when played|
+|Up|![forward_slash]|![pitch]|Increasing pitch when played|
+|Sine|![sine]|![pitch]|Alternating pitch increase and decrease when played|
+
+There is only pitch available for the LFO on the noize instrument. The change to pitch really modifies the frequency distribution of the noize. Lower pitch sets a lower bar to the randomness creating a lower pitch sound. 
+
+Raising the pitch only has effect if starting from a lower note.
+
+    TODO ADD POLY NOTES
 
 |**Sample instrument**|
 |-|
