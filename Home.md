@@ -260,6 +260,11 @@ The `LFO` and `LFO Frequency` apply to the `LFO Shape` chosen above the instrume
 
 The `LFO shape` is applied to what appears next to it in the instrument. Holding down on the icon shows the associated hints.
 
+|NOTE|
+|-|
+|`!`|
+|👇|
+
 There is only pitch available for the LFO on the noize instrument. The change to pitch really modifies the frequency distribution of the noize. Lower pitch sets a lower bar to the randomness creating a lower pitch sound. 
 
 Raising the pitch only has effect if starting from a lower note.
