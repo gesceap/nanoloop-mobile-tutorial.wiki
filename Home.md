@@ -219,7 +219,28 @@ Choosing FM (frequency modulation) ![fm] gives you the following parameters in t
 
 `Amplitude Modulation` may not be available on older versions of Nanoloop.
 
-    TODO COPY FROM OTHER INSTRUMENT AND UPDATE
+The `LFO` and `LFO Frequency` apply to the `LFO Shape` chosen above the instrument window
+
+|LFO Shape|Downward|Upward|Alternating|
+|-|-|-|-|
+|Image|![backslash]|![forward_slash]|![sine]|
+
+The `LFO shape` is applied to what appears next to it in the instrument. Holding down on the icon shows the associated hints.
+
+|LFO Shape|Pitch|Pulse width|Cutoff|
+|-|-|-|-|
+|Image|![pitch]|![fm]|![cutoff]|
+|Hint|`lfo -> pitch`|`lfo -> modulation freq`|`lfo -> modulation`|
+
+For example:
+
+||LFO Shape|Used with|Produces|
+|-|-|-|-|
+|Downward|![backslash]|![pitch]|Decreasing pitch when played|
+|Upward|![forward_slash]|![fm]|Increasing modulation frequency when played|
+|Alternating|![sine]|![cutoff]|Alternating modulation will increase and decrease when played|
+
+    TODO ADD POLY NOTES
 
 |**Noise instrument**|
 |-|
