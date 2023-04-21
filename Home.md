@@ -227,7 +227,7 @@ The `LFO` and `LFO Frequency` apply to the `LFO Shape` chosen above the instrume
 
 The `LFO shape` is applied to what appears next to it in the instrument. Holding down on the icon shows the associated hints.
 
-|LFO Shape|Pitch|Pulse width|Cutoff|
+|LFO Shape|Pitch|Modulation Frequency|Modulation|
 |-|-|-|-|
 |Image|![pitch]|![fm]|![cutoff]|
 |Hint|`lfo -> pitch`|`lfo -> modulation freq`|`lfo -> modulation`|
