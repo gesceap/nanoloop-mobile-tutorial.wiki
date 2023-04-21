@@ -345,6 +345,8 @@ To loop a section in song mode, tap and drag the section in the page of the song
 
 Then push the loop play button ![loop_play]
 
+![looping_song_mode_gif]
+
 ##### Copy & Paste
 
 If you select a section to loop play in the song editor, it is automatically copied. 
@@ -568,3 +570,4 @@ A distortion effect can be produced only by exporting at a instrument or sample 
 [pattern_length_gif]: https://user-images.githubusercontent.com/33520071/230664029-c55ba576-b0f9-441b-a1e6-3b3e8757d233.gif
 [parameters_changing_gif]: https://user-images.githubusercontent.com/33520071/230664731-b9b2f194-cb53-453c-a6fc-edceb9bd9951.gif
 [rename_gif]: https://user-images.githubusercontent.com/33520071/231287137-e949ef79-967d-4b02-95a9-e4ca5c2d23e0.gif
+[looping_song_mode_gif]: https://user-images.githubusercontent.com/33520071/233696617-e854f37a-7d87-47b7-a24b-151c6095d606.gif
