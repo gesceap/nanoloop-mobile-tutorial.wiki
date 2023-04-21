@@ -260,10 +260,9 @@ The `LFO` and `LFO Frequency` apply to the `LFO Shape` chosen above the instrume
 
 The `LFO shape` is applied to what appears next to it in the instrument. Holding down on the icon shows the associated hints.
 
-|NOTE|
+|*NOTE*|
 |-|
 |`!`|
-|👇|
 
 There is only pitch available for the LFO on the noize instrument. The change to pitch really modifies the frequency distribution of the noize. Lower pitch sets a lower bar to the randomness creating a lower pitch sound. 
 
@@ -310,13 +309,13 @@ There is a sequence editor which is made of eight rows, one for each channel.
 
 |Channel|![a]|![b]|![c]|![d]|![e]|![f]|![g]|![h]|
 |-|-|-|-|-|-|-|-|-|
-| |![minus]|![minus]|![minus]|![minus]|![minus]|![minus]|![minus]|![minus]|
+|Empty Channel Sequences|![minus]|![minus]|![minus]|![minus]|![minus]|![minus]|![minus]|![minus]|
 
 Below the sequence editor is the following buttons
 
 |Page Up|Page Down|Paste|Loop Play|Play|Stop|Pattern|Empty|
 |-|-|-|-|-|-|-|-|
-| | |![paste_song_mode]|![loop_play]|![play]|![stop]|![pattern]|![minus]|
+|![page_up]|![page_down]|![paste_song_mode]|![loop_play]|![play]|![stop]|![pattern]|![minus]|
 
 Below that are the numbers for the sequences.
 
@@ -505,6 +504,8 @@ A distortion effect can be produced only by exporting at a instrument or sample 
 [y]: https://user-images.githubusercontent.com/33520071/229681717-5f4e9364-6378-4d02-9643-e46bc509d016.jpg
 [z]: https://user-images.githubusercontent.com/33520071/229681720-42435ce0-ba8b-4280-9f9c-b3c39f3b4517.jpg
 
+[page_up]: https://user-images.githubusercontent.com/33520071/233695318-815cc2c2-747a-4c84-9bcf-fa10ad0b6246.png
+[page_down]: https://user-images.githubusercontent.com/33520071/233695383-e492bc8a-832e-4073-b34c-79417a7f0633.png
 [size_color_menu]: https://user-images.githubusercontent.com/33520071/232339497-903a60f3-2cb4-4eca-829b-42cab42c9fb3.png
 [low_bracket]: https://user-images.githubusercontent.com/33520071/229681582-e5c4e86c-3c20-4a0c-a863-832aa70ecab0.jpg
 [plus]: https://user-images.githubusercontent.com/33520071/229681583-9188f145-66d1-4629-ba0b-3e48c77036cd.jpg
