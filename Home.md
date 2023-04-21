@@ -261,7 +261,7 @@ The `LFO` and `LFO Frequency` apply to the `LFO Shape` chosen above the instrume
 The `LFO shape` is applied to what appears next to it in the instrument. Holding down on the icon shows the associated hints.
 
 |LFO Shape|Pitch|
-|-|-|-|-|
+|-|-|
 |Image|![pitch]|
 |Hint|`lfo -> pitch`|
 
