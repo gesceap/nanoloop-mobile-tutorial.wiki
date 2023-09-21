@@ -392,8 +392,39 @@ Let's go over some more advanced topics of the nanoloop mobile app.
 ### Synth programming
 
 #### Monophonic
+
+Monophonic synths are when the `voice` setting is set to ![one_poly] in the instrument screen.
+
+In monophonic (1 voice mode) each new note cuts off the previous note.
+
+Monophonic mode is good for leads and basses.
+
 #### Polyphonic
+
+Polyphonic synths are when the `voice` setting is set to ![two_poly] or ![three_poly] in the instrument screen.
+
+The maximum polyphony for any synth is 3 notes.
+
+When a fourth note is played, the least recent note is disabled. 
+
+Here is an example of a four note pattern:
+
+|sequence|
+|-|
+|![poly_four_note_sequence]|
+ 
+In the above sequence :point_up: when the `b` note is played, the `c` note is disabled.
+
+|*TIP :moneybag: *|
+|-|
+|`!`|
+
+You can use the polyphany cut to play multiple chords!
+
+In the previous example, when the fourth note is played, you have changed from a c-major (`c` `e` `g`) to a e-minor (`e` `g` `b`).
+
 ##### Arp chords
+#### Layering
 #### Detuning
 
 ### Bass programming
@@ -403,7 +434,8 @@ Bass programming can be done using any instrument type. You can get very good ba
 #### FM
 #### Pulse
 #### Samples
-#### Layering & Detune 
+#### Layering
+#### Detuning
 
 ### Wave programming
 
@@ -563,6 +595,7 @@ A distortion effect can be produced only by exporting at a instrument or sample 
 [instrument_editor]: https://user-images.githubusercontent.com/33520071/229681673-8a4e12e3-1598-4b7a-b5b3-fe062dd4b291.jpg
 [shift_pattern2]: https://user-images.githubusercontent.com/33520071/229681674-48102665-5348-4b29-a89c-edd1f6a0d1f7.jpg
 [song_mode]: https://user-images.githubusercontent.com/33520071/231838660-79960f5b-979a-47ff-a73b-dc288b92dff3.png
+[poly_four_note_sequence]: https://github.com/gesceap/nanoloop-mobile-tutorial/assets/33520071/67f4def4-c8f6-4bbe-aa74-789f91071d51
 
 [comment]: <> (GIFs)
 
