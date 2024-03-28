@@ -424,8 +424,43 @@ You can use the polyphany cut to play multiple chords!
 In the previous example, when the fourth note is played, you have changed from a c-major (`c` `e` `g`) to a e-minor (`e` `g` `b`).
 
 ##### Arp chords
+
+A way to fake polyphony is by rapid arpeggiation of notes. The sequencer does not allow for speed multipliers so you can play multiple notes quickly and export wave loops for later imports. 
+
+    TODO image or gif of arp + export
+
+* Make an arpeggiation of notes
+* Export the sequence
+* Import into a channel
+
+The imported arp chord can be looped for more sustain.
+
 #### Layering
+
+One methodology for creating a more right polyphonic synth is layering. This can be done by making a channel with a few sequences, copying the channel and modifying the parameters in the second channel.
+
+    TODO copy paste and modify gif
+
+Some potential things to change in the second channel can be:
+
+* Octave
+* Instrument type
+* Oscillation
+ 
 #### Detuning
+
+Detuning is taking the synth and slightly changing the pitch. This can only really be done in two ways:
+
+1. Using a sample fine tune ![fine_tune]
+2. Using LFO ![forward_slash] & pitch ![pitch] on step
+
+Detuning with (1) is just a step paramter change of fine tune in the sequencer.
+
+    TODO gif pitch sample change in sequence
+
+Detuning with (2) is a LFO parameter change in the sequencer. It requires the LFO being set on the instrument.
+
+    TODO gif LFO in on instrument and sequence
 
 ### Bass programming
 
