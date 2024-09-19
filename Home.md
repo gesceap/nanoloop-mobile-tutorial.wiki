@@ -495,7 +495,25 @@ TODO gif with modulation and lfo up/down
 #### Pulse
 #### Samples
 #### Layering
+
+There are a few types of layering which are interesting to try:
+
+* Multiple instrument layering
+* Detuned layering
+* Octave layering
+* Fixed transpose layering
+
+Any of these techniques can be used together, let's talk about them.
+
 #### Detuning
+
+If you read any section, this is the one to read. Adding a detuned bass, especially a layered detuned bass will give a really rich full bodied sound. To get a bass which is detuned you set `lfo` to `lfo down` or `lfo up`. Then set to `lfo -> pitch`. Finally set the lfo amount low `1-10` and `lfo frequency` very low `1-5`.
+
+What this does it makes the initial tone slightly higher (`lfo up`) or slightly lower (`lfo down`). The note will be slightly detuned and when layered on another bass, it will give a lot of unique overtones. It sounds similar to the chorus effect.
+
+```
+TODO gif detuned layered bass.
+```
 
 ### Wave programming
 
