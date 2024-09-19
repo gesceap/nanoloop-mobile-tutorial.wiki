@@ -466,7 +466,32 @@ Detuning with (2) is a LFO parameter change in the sequencer. It requires the LF
 
 Bass programming can be done using any instrument type. You can get very good bass sounds by layering or simply using step based parameter changes.
 
+In this section, I will mainly give some tips and suggestions on making bass sounds with different instruments.
+
+For the most part you are going to want to use monophonic mode ![one_poly], otherwise your bass sounds will overlap and become difficult to distinguish. Generally lower bass sounds (sub frequencies) are when the octave is set to `-2` or lower.
+
 #### FM
+
+To get a nice sub sound, FM is the way to go. If you want a simple sub set the modulation ![cutoff] param very low (`0-10`) and the modulation ![fm] to `2`. Modulation values in mid-ranges give nice overtones. 
+
+```
+TODO gif with sub bass sound FM
+```
+
+modulation values in the mid range loose lower frequencies but are great for layering.
+
+If you want more punchy or clicky sounds, set `lfo` to `lfo -> pitch` then `lfo down` and modifying `lfo amount` and `lfo frequency` will give you a pitched down sound when the note is started. This can be layered with kicks to give a good punch.
+
+```
+TODO gif with pitch down FM
+```
+
+If you want a more, dirty or acidy sound, set `lfo` to `lfo -> modulation` then `lfo down` or `lfo up` and change your `lfo amount` and `lfo frequency`. If you are using `lfo up` you can get a nice rich sub by also setting the `modulation` to a mid range which will sweep sub frequencies up.
+
+```
+TODO gif with modulation and lfo up/down
+```
+
 #### Pulse
 #### Samples
 #### Layering
